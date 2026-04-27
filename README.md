@@ -1,37 +1,38 @@
 <div align="center">
 
-# Hi, I'm 李恒 👋
+# Hi, I'm Ethan Lee 👋
 
 ### Undergraduate Student · CS Learner · Builder in Progress
 
 <p>
   <a href="https://lheng2386-png.github.io">
-    <img src="https://img.shields.io/badge/Homepage-lheng2386--png.github.io-blue?style=for-the-badge&logo=githubpages" />
+    <img src="https://img.shields.io/badge/Homepage-lheng2386--png.github.io-38BDF8?style=for-the-badge&logo=githubpages&logoColor=white" />
   </a>
   <a href="mailto:lheng2386@gmail.com">
-    <img src="https://img.shields.io/badge/Email-lheng2386%40gmail.com-red?style=for-the-badge&logo=gmail" />
+    <img src="https://img.shields.io/badge/Email-lheng2386%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
   <a href="https://t.me/nsygsb">
-    <img src="https://img.shields.io/badge/Telegram-%40nsygsb-26A5E4?style=for-the-badge&logo=telegram" />
+    <img src="https://img.shields.io/badge/Telegram-%40nsygsb-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" />
   </a>
 </p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=700&lines=Computer+Science+Student;Learning+Algorithms+%26+Systems;Math+Modeling+%7C+AI+%7C+SDN+%2F+P4;Building+my+own+research+and+project+portfolio" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=760&lines=Computer+Science+Undergraduate;Algorithms+%7C+Math+Modeling+%7C+AI;SDN+%2F+P4+Programmable+Networks;Building+my+research+and+project+portfolio" />
 
 </div>
 
 ---
 
-> 在代码与现实之间，寻找一个可以被实现的想法。  
 > Between code and reality, I try to build ideas that can actually run.
 
 ---
 
 ## 👨‍💻 About Me
 
-Hi, I’m **李恒**, an undergraduate student at **Wuhan University of Science and Technology**.
+Hi, I’m **Ethan Lee**, an undergraduate student at **Wuhan University of Science and Technology**.
 
-I am currently building my foundation in **computer science**, with interests across:
+I am currently building my foundation in computer science through algorithms, mathematical modeling, AI applications, and network systems.
+
+My current interests include:
 
 - **Algorithms & Data Structures**
 - **Mathematical Modeling**
@@ -40,7 +41,7 @@ I am currently building my foundation in **computer science**, with interests ac
 - **Embodied AI & LLM-based Systems**
 - **Project-driven Learning**
 
-I believe that a good undergraduate portfolio should not only show what I have learned,  
+I believe a good undergraduate portfolio should not only show what I have learned,  
 but also show what I have **built**, **tested**, **written**, and **improved**.
 
 ---
@@ -57,7 +58,7 @@ but also show what I have **built**, **tested**, **written**, and **improved**.
 
 ## ✨ Highlights
 
-- 🎓 Undergraduate student majoring in computer-related fields
+- 🎓 Undergraduate student in computer science-related fields
 - 🧠 Interested in AI, mathematical modeling, and network systems
 - 🛠️ Building personal projects with Python, HTML/CSS, and GitHub Pages
 - 📚 Maintaining algorithm notes and technical learning records
@@ -120,11 +121,11 @@ I am especially interested in turning modeling papers into software prototypes o
 
 ## 🚀 Featured Projects
 
-### 智“熄”长明：智慧教室自适应节能系统
+### Smart Classroom Energy-Saving System
 
 A smart classroom energy-saving system concept based on sensors and embedded devices.
 
-**Keywords:** Raspberry Pi, Arduino, PIR sensor, light control, real-time display
+**Keywords:** Raspberry Pi, Arduino, PIR Sensor, Light Control, Real-time Display
 
 Planned features:
 
@@ -136,7 +137,7 @@ Planned features:
 
 ---
 
-### 高血脂风险分层预警与干预推荐系统
+### Hyperlipidemia Risk Warning and Intervention Recommendation System
 
 A health risk prediction and intervention recommendation system inspired by mathematical modeling work.
 
@@ -177,11 +178,11 @@ Planned experiments:
 ### Currently Learning
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Algorithms-Data%20Structures-blue?style=flat-square" />
-  <img src="https://img.shields.io/badge/Math%20Modeling-Competition-orange?style=flat-square" />
-  <img src="https://img.shields.io/badge/SDN-P4-green?style=flat-square" />
-  <img src="https://img.shields.io/badge/AI-LLM%20Applications-purple?style=flat-square" />
-  <img src="https://img.shields.io/badge/Python-Beginner%20to%20Advanced-yellow?style=flat-square" />
+  <img src="https://img.shields.io/badge/Algorithms-Data%20Structures-38BDF8?style=flat-square" />
+  <img src="https://img.shields.io/badge/Math%20Modeling-Competition-F97316?style=flat-square" />
+  <img src="https://img.shields.io/badge/SDN-P4-22C55E?style=flat-square" />
+  <img src="https://img.shields.io/badge/AI-LLM%20Applications-A855F7?style=flat-square" />
+  <img src="https://img.shields.io/badge/Python-Beginner%20to%20Advanced-EAB308?style=flat-square" />
 </p>
 
 ---
@@ -257,7 +258,7 @@ but also the process of becoming better.
 
 - I like turning competition ideas into real software prototypes.
 - I use Obsidian to organize algorithm notes and technical knowledge.
-- I believe undergraduate growth is a long-term project: **方向感 + 执行力 + 作品集**.
+- I believe undergraduate growth is a long-term project: **direction + execution + portfolio**.
 - My current GitHub is not perfect yet, but it is becoming my public learning record.
 
 ---
@@ -266,6 +267,6 @@ but also the process of becoming better.
 
 ### Thanks for visiting my profile.
 
-<img src="https://komarev.com/ghpvc/?username=lheng2386-png&style=flat-square&color=blue" />
+<img src="https://komarev.com/ghpvc/?username=lheng2386-png&style=flat-square&color=38BDF8" />
 
 </div>
