@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=760&lines=Computer+Science+Undergraduate;Algorithms+%7C+Math+Modeling+%7C+AI;SDN+%2F+P4+Programmable+Networks;Building+my+research+and+project+portfolio" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=760&lines=Computer+Science+Undergraduate;LLM+Inference+and+Evaluation;Database+Systems+%7C+Computer+Vision;Algorithms+%7C+Mathematical+Modeling" />
 
 </div>
 
@@ -30,14 +30,16 @@
 
 Hi, I’m **Ethan Lee**, an undergraduate student at **Wuhan University of Science and Technology**.
 
-I am currently building my foundation in computer science through algorithms, mathematical modeling, AI applications, and network systems.
+My current research interests include LLM inference and evaluation, database systems, and computer vision. I also work on algorithms, mathematical modeling, and AI applications.
 
 My current interests include:
 
 - **Algorithms & Data Structures**
 - **Mathematical Modeling**
 - **Artificial Intelligence Applications**
-- **SDN / P4 Programmable Networks**
+- **LLM Inference & Evaluation**
+- **Database Systems**
+- **Computer Vision**
 - **Embodied AI & LLM-based Systems**
 - **Project-driven Learning**
 
@@ -48,10 +50,12 @@ but also show what I have **built**, **tested**, **written**, and **improved**.
 
 ## 🔥 Current Focus
 
+- Exploring LLM inference and evaluation
+- Following database systems research published in PVLDB
+- Studying computer vision methods and applications
 - Building a solid algorithm training system with Python and C
 - Learning mathematical modeling workflows and paper-style technical writing
 - Exploring AI-based software systems and competition projects
-- Studying SDN, Mininet, OpenFlow, Open vSwitch, and P4
 - Turning ideas from papers and competitions into usable demos
 
 ---
@@ -59,7 +63,7 @@ but also show what I have **built**, **tested**, **written**, and **improved**.
 ## ✨ Highlights
 
 - 🎓 Undergraduate student in computer science-related fields
-- 🧠 Interested in AI, mathematical modeling, and network systems
+- 🧠 Interested in LLMs, database systems, computer vision, and mathematical modeling
 - 🛠️ Building personal projects with Python, HTML/CSS, and GitHub Pages
 - 📚 Maintaining algorithm notes and technical learning records
 - 🚀 Long-term goal: develop strong research ability and project execution ability
@@ -74,7 +78,9 @@ I am interested in how AI systems can be transformed from “models” into usab
 
 Current interests include:
 
+- LLM inference and evaluation
 - LLM-based applications
+- Computer vision
 - Multi-agent systems
 - AI innovation competition projects
 - Embodied intelligence
@@ -83,21 +89,9 @@ Current interests include:
 
 ---
 
-### 🌐 SDN / P4 Programmable Networks
+### 🗄️ Database Systems
 
-I am also learning software-defined networking and programmable data planes.
-
-Current learning stack:
-
-- Mininet
-- Open vSwitch
-- OpenFlow
-- P4 language basics
-- Network topology experiments
-- Flow table control and packet forwarding logic
-
-My current goal is to gradually build small but complete SDN / P4 experiments,  
-from basic topology construction to programmable packet processing.
+I follow database systems research published in the Proceedings of the VLDB Endowment (PVLDB).
 
 ---
 
@@ -153,22 +147,6 @@ Planned features:
 
 ---
 
-### SDN / P4 Learning Lab
-
-A long-term learning project for programmable networks.
-
-**Keywords:** SDN, P4, Mininet, OpenFlow, OVS
-
-Planned experiments:
-
-- Custom network topologies
-- Flow table insertion and deletion
-- Packet forwarding experiments
-- Basic tunnel implementation
-- Simple flow statistics system
-
----
-
 ## 🛠️ Tech Stack
 
 <p align="left">
@@ -180,7 +158,8 @@ Planned experiments:
 <p align="left">
   <img src="https://img.shields.io/badge/Algorithms-Data%20Structures-38BDF8?style=flat-square" />
   <img src="https://img.shields.io/badge/Math%20Modeling-Competition-F97316?style=flat-square" />
-  <img src="https://img.shields.io/badge/SDN-P4-22C55E?style=flat-square" />
+  <img src="https://img.shields.io/badge/Database%20Systems-PVLDB-22C55E?style=flat-square" />
+  <img src="https://img.shields.io/badge/Computer%20Vision-CV-2563EB?style=flat-square" />
   <img src="https://img.shields.io/badge/AI-LLM%20Applications-A855F7?style=flat-square" />
   <img src="https://img.shields.io/badge/Python-Beginner%20to%20Advanced-EAB308?style=flat-square" />
 </p>
@@ -202,17 +181,16 @@ Planned experiments:
 │   ├── Machine Learning Models
 │   └── Paper Writing
 │
-├── AI Applications
+├── AI & Computer Vision
+│   ├── LLM Inference and Evaluation
+│   ├── Computer Vision
 │   ├── LLM Tools
 │   ├── Multi-agent Ideas
 │   ├── Interpretable ML
 │   └── Software Prototype
 │
-└── SDN / P4
-    ├── Mininet
-    ├── Open vSwitch
-    ├── OpenFlow
-    └── P4 Tutorials
+└── Database Systems
+    └── PVLDB Papers
 ```
 
 ---
