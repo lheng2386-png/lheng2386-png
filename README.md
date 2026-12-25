@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=760&lines=Computer+Science+Undergraduate;LLM+Inference+and+Evaluation;Database+Systems+%7C+Computer+Vision;Algorithms+%7C+Mathematical+Modeling" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=760&lines=Computer+Science+Undergraduate;Large+Language+Models;Database+Systems+%7C+Computer+Vision;Algorithms+%7C+Mathematical+Modeling" />
 
 </div>
 
@@ -30,14 +30,14 @@
 
 Hi, I’m **Ethan Lee**, an undergraduate student at **Wuhan University of Science and Technology**.
 
-My current research interests include LLM inference and evaluation, database systems, and computer vision. I also work on algorithms, mathematical modeling, and AI applications.
+My current research interests include large language models, database systems, and computer vision. I also work on algorithms, mathematical modeling, and AI applications.
 
 My current interests include:
 
 - **Algorithms & Data Structures**
 - **Mathematical Modeling**
 - **Artificial Intelligence Applications**
-- **LLM Inference & Evaluation**
+- **Large Language Models**
 - **Database Systems**
 - **Computer Vision**
 - **Embodied AI & LLM-based Systems**
@@ -50,9 +50,7 @@ but also show what I have **built**, **tested**, **written**, and **improved**.
 
 ## 🔥 Current Focus
 
-- Exploring LLM inference and evaluation
-- Following database systems research published in PVLDB
-- Studying computer vision methods and applications
+- Exploring large language models, database systems, and computer vision
 - Building a solid algorithm training system with Python and C
 - Learning mathematical modeling workflows and paper-style technical writing
 - Exploring AI-based software systems and competition projects
@@ -78,7 +76,6 @@ I am interested in how AI systems can be transformed from “models” into usab
 
 Current interests include:
 
-- LLM inference and evaluation
 - LLM-based applications
 - Computer vision
 - Multi-agent systems
@@ -86,12 +83,6 @@ Current interests include:
 - Embodied intelligence
 - Interpretable machine learning
 - AI-assisted mathematical modeling
-
----
-
-### 🗄️ Database Systems
-
-I follow database systems research published in the Proceedings of the VLDB Endowment (PVLDB).
 
 ---
 
@@ -158,7 +149,7 @@ Planned features:
 <p align="left">
   <img src="https://img.shields.io/badge/Algorithms-Data%20Structures-38BDF8?style=flat-square" />
   <img src="https://img.shields.io/badge/Math%20Modeling-Competition-F97316?style=flat-square" />
-  <img src="https://img.shields.io/badge/Database%20Systems-PVLDB-22C55E?style=flat-square" />
+  <img src="https://img.shields.io/badge/Database-Systems-22C55E?style=flat-square" />
   <img src="https://img.shields.io/badge/Computer%20Vision-CV-2563EB?style=flat-square" />
   <img src="https://img.shields.io/badge/AI-LLM%20Applications-A855F7?style=flat-square" />
   <img src="https://img.shields.io/badge/Python-Beginner%20to%20Advanced-EAB308?style=flat-square" />
@@ -182,7 +173,6 @@ Planned features:
 │   └── Paper Writing
 │
 ├── AI & Computer Vision
-│   ├── LLM Inference and Evaluation
 │   ├── Computer Vision
 │   ├── LLM Tools
 │   ├── Multi-agent Ideas
@@ -190,7 +180,6 @@ Planned features:
 │   └── Software Prototype
 │
 └── Database Systems
-    └── PVLDB Papers
 ```
 
 ---
