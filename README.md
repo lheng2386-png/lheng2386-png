@@ -34,8 +34,6 @@ My current research interests include large language models, database systems, a
 
 My current interests include:
 
-- **Algorithms & Data Structures**
-- **Mathematical Modeling**
 - **Artificial Intelligence Applications**
 - **Large Language Models**
 - **Database Systems**
