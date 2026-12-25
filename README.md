@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=760&lines=Computer+Science+Undergraduate;Large+Language+Models;Database+Systems+%7C+Computer+Vision;Algorithms+%7C+Mathematical+Modeling" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=760&lines=Computer+Science+Undergraduate;Large+Language+Models;Database+Systems+%7C+Computer+Vision" />
 
 </div>
 
@@ -30,75 +30,11 @@
 
 Hi, I’m **Ethan Lee**, an undergraduate student at **Wuhan University of Science and Technology**.
 
-My current research interests include large language models, database systems, and computer vision. I also work on algorithms, mathematical modeling, and AI applications.
-
-My current interests include:
-
-- **Artificial Intelligence Applications**
-- **Large Language Models**
-- **Database Systems**
-- **Computer Vision**
-- **Embodied AI & LLM-based Systems**
-- **Project-driven Learning**
-
-I believe a good undergraduate portfolio should not only show what I have learned,  
-but also show what I have **built**, **tested**, **written**, and **improved**.
-
 ---
 
 ## 🔥 Current Focus
 
-- Exploring large language models, database systems, and computer vision
-- Building a solid algorithm training system with Python and C
-- Learning mathematical modeling workflows and paper-style technical writing
-- Exploring AI-based software systems and competition projects
-- Turning ideas from papers and competitions into usable demos
-
----
-
-## ✨ Highlights
-
-- 🎓 Undergraduate student in computer science-related fields
-- 🧠 Interested in LLMs, database systems, computer vision, and mathematical modeling
-- 🛠️ Building personal projects with Python, HTML/CSS, and GitHub Pages
-- 📚 Maintaining algorithm notes and technical learning records
-- 🚀 Long-term goal: develop strong research ability and project execution ability
-
----
-
-## 🧭 Research & Learning Interests
-
-### 🤖 AI & Intelligent Systems
-
-I am interested in how AI systems can be transformed from “models” into usable applications.
-
-Current interests include:
-
-- LLM-based applications
-- Computer vision
-- Multi-agent systems
-- AI innovation competition projects
-- Embodied intelligence
-- Interpretable machine learning
-- AI-assisted mathematical modeling
-
----
-
-### 📊 Mathematical Modeling
-
-I see mathematical modeling as a bridge between real-world problems and computational solutions.
-
-Current focus:
-
-- Data preprocessing
-- Model selection
-- Visualization
-- Sensitivity analysis
-- Error analysis
-- Paper structure design
-- Competition-oriented writing
-
-I am especially interested in turning modeling papers into software prototypes or decision-support systems.
+My research interests are **large language models**, **database systems**, and **computer vision**.
 
 ---
 
@@ -142,44 +78,6 @@ Planned features:
   <img src="https://skillicons.dev/icons?i=python,c,html,css,git,github,vscode,linux" />
 </p>
 
-### Currently Learning
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Algorithms-Data%20Structures-38BDF8?style=flat-square" />
-  <img src="https://img.shields.io/badge/Math%20Modeling-Competition-F97316?style=flat-square" />
-  <img src="https://img.shields.io/badge/Database-Systems-22C55E?style=flat-square" />
-  <img src="https://img.shields.io/badge/Computer%20Vision-CV-2563EB?style=flat-square" />
-  <img src="https://img.shields.io/badge/AI-LLM%20Applications-A855F7?style=flat-square" />
-  <img src="https://img.shields.io/badge/Python-Beginner%20to%20Advanced-EAB308?style=flat-square" />
-</p>
-
----
-
-## 📌 Learning Roadmap
-
-```text
-2026
-├── Algorithms
-│   ├── Array / Linked List / Hash Table
-│   ├── Stack / Queue / Tree / Graph
-│   └── Dynamic Programming / Greedy / Search
-│
-├── Mathematical Modeling
-│   ├── Data Analysis
-│   ├── Visualization
-│   ├── Machine Learning Models
-│   └── Paper Writing
-│
-├── AI & Computer Vision
-│   ├── Computer Vision
-│   ├── LLM Tools
-│   ├── Multi-agent Ideas
-│   ├── Interpretable ML
-│   └── Software Prototype
-│
-└── Database Systems
-```
-
 ---
 
 ## 📈 GitHub Stats
@@ -221,8 +119,7 @@ but also the process of becoming better.
 
 ## ⚡ Fun Fact
 
-- I like turning competition ideas into real software prototypes.
-- I use Obsidian to organize algorithm notes and technical knowledge.
+- I use Obsidian to organize my technical notes.
 - I believe undergraduate growth is a long-term project: **direction + execution + portfolio**.
 - My current GitHub is not perfect yet, but it is becoming my public learning record.
 
