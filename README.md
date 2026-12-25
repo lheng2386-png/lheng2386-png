@@ -38,57 +38,11 @@ My research interests are **large language models**, **database systems**, and *
 
 ---
 
-## 🚀 Featured Projects
-
-### Smart Classroom Energy-Saving System
-
-A smart classroom energy-saving system concept based on sensors and embedded devices.
-
-**Keywords:** Raspberry Pi, Arduino, PIR Sensor, Light Control, Real-time Display
-
-Planned features:
-
-- Human presence detection
-- Environmental brightness monitoring
-- Light-on duration statistics
-- Real-time status display
-- Classroom energy-saving decision logic
-
----
-
-### Hyperlipidemia Risk Warning and Intervention Recommendation System
-
-A health risk prediction and intervention recommendation system inspired by mathematical modeling work.
-
-**Keywords:** Machine Learning, Risk Prediction, SHAP, Logistic Regression, XGBoost
-
-Planned features:
-
-- Health data preprocessing
-- Risk stratification
-- Model prediction
-- Explainable AI visualization
-- Personalized intervention recommendation
-
----
-
 ## 🛠️ Tech Stack
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=python,c,html,css,git,github,vscode,linux" />
 </p>
-
----
-
-## 📈 GitHub Stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=lheng2386-png&show_icons=true&theme=tokyonight&hide_border=true" />
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lheng2386-png&layout=compact&theme=tokyonight&hide_border=true" />
-
-</div>
 
 ---
 
